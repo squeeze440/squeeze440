@@ -13,7 +13,7 @@
 
 ## About
 
-Offensive security researcher focused on **web application security**, **vulnerability research**, and **coordinated disclosure**. I audit open-source projects for exploitable bugs — from source down to a working proof-of-concept — and report through responsible disclosure channels.
+Offensive security researcher into web app security and vulnerability research. I dig through open-source projects for exploitable bugs, write working PoCs, and report them through coordinated disclosure.
 
 <br>
 
